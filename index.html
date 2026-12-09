@@ -1,0 +1,579 @@
+
+<!DOCTYPE html>
+<!-- Giulchin -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Seva's Bakery | Homemade Cakes & Treats</title>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        /* HEADER */
+
+        .header-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 6%;
+        }
+
+        .header {
+            background-color: #3B2115;
+            color: #FEF9E2;
+        }
+
+        .logo {
+            font-size: 30px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .order-link {
+            border-bottom: 1px solid #D9AD7C;
+            padding-bottom: 5px;
+        }
+
+
+        /* HERO BANNER */
+
+        .hero {
+            background-color: #562B19;
+            color: #FEF9E2;
+            min-height: 520px;
+            padding: 65px 8% 35px;
+
+            position: relative;
+            overflow: hidden;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero h1 {
+            font-size: 150px; 
+            line-height: 0.72;
+            text-align: center;
+            text-transform: uppercase;
+            font-weight: 400;
+            letter-spacing: -5px;
+            z-index: 1;
+        }
+
+        .hero-image {
+            position: absolute;
+            width: 125px;
+            height: 150px;
+            background-color: #B9986D;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            color: #3B2115;
+            font-size: 12px;
+
+            border: 3px solid #FEF9E2;
+            box-shadow: 4px 5px 10px rgba(0, 0, 0, 0.25);
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .image-one {
+            top: 65px;
+            right: 20%;
+        }
+
+        .image-two {
+            bottom: 75px;
+            left: 18%;
+        }
+
+        .hero-bottom {
+            margin-top: 45px;
+            text-align: center;
+            z-index: 2;
+        }
+
+        .hero-bottom p {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 25px;
+            margin-bottom: 12px;
+        }
+
+        .hero-bottom a {
+            font-size: 12px;
+            text-transform: uppercase;
+            border-bottom: 1px solid #FEF9E2;
+            padding-bottom: 4px;
+        }
+
+
+        /* COMMON SECTION SETTINGS */
+
+        .section {
+            padding: 90px 8%;
+        }
+
+        .eyebrow {
+            font-size: 11px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+            color: #914A2C;
+        }
+
+        .section h2,
+        .ingredients h2 {
+            font-size: 55px;
+            font-weight: 400;
+            margin-bottom: 25px;
+        }
+
+
+        /* ABOUT US */
+
+        .about {
+            display: flex;
+            justify-content: space-between;
+            gap: 70px;
+            align-items: center;
+        }
+
+        .about-content {
+            max-width: 480px;
+        }
+
+        .about-text {
+            font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 25px;
+        }
+
+        .about-image {
+            min-height: 350px;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .about-image img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* IMAGE PLACEHOLDERS */
+
+        .image-placeholder {
+            background-color: #E9D9C0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #562B19;
+            font-size: 13px;
+        }
+
+
+        /* TEXT LINKS */
+
+        .text-link {
+            display: inline-block;
+            font-size: 13px;
+            border-bottom: 1px solid #562B19;
+            padding-bottom: 5px;
+            transition: color 0.3s ease;
+        }
+
+        .text-link:hover {
+            color: #914A2C;
+        }
+
+
+        /* INGREDIENTS */
+
+        .ingredients {
+            background-color: #3B2115;
+            color: #FEF9E2;
+            text-align: center;
+            padding: 75px 8%;
+        }
+
+        .ingredients .eyebrow {
+            color: #D9AD7C;
+        }
+
+        .ingredients h2 {
+            margin-bottom: 45px;
+        }
+
+        .ingredients-layout {
+           display: flex;
+           align-items: center;
+           justify-content: space-between;
+           gap: 35px;
+        }
+
+        .bun-image {
+           width: 100%;
+           height: 300px;
+           display: flex;
+           justify-content: center;
+           align-items: center;
+        }
+
+        .bun-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        .ingredient-list {
+            display: flex;
+            flex-direction: column;
+            gap: 35px;
+        }
+
+        .ingredient {
+            text-align: left;
+            border-bottom: 1px solid #8A6045;
+            padding-bottom: 12px;
+        }
+
+        .ingredient span {
+            color: #D9AD7C;
+            font-size: 11px;
+        }
+
+        .ingredient p {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 22px;
+        }
+
+
+        /* OUR FAVORITES */
+
+        .favorites {
+            text-align: center;
+        }
+
+        .favorites-grid {
+            display: flex;
+            justify-content: space-between;
+            gap: 25px;
+            margin: 35px 0;
+        }
+
+        .favorite-item {
+           flex: 1;
+        }
+
+        .favorite-image {
+            height: 220px;
+            width: 100%;
+            margin-bottom: 15px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        .favorite-image img {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            max-width: 80%;
+            max-height: 200px;
+            width: auto;
+            height: auto;
+            object-fit: contain;
+            display: block;
+            z-index: 1;
+            filter: drop-shadow(-10px 38px 18px rgba(0, 0, 0, 0.17));
+        }
+
+        .favorite-item h3 {
+            font-size: 24px;
+            font-weight: 500;
+        }
+
+
+        /* MOBILE VERSION */
+
+        @media (max-width: 700px) {
+
+
+            .navigation ul {
+                gap: 15px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .navigation a {
+                font-size: 11px;
+            }
+
+            .hero {
+                min-height: 400px;
+            }
+
+           .hero h1 {
+                font-size: 70px;
+            }
+
+            .hero-image {
+                width: 75px;
+                height: 95px;
+            }
+
+            .image-one {
+                top: 20px;
+                right: 12%;
+            }
+
+            .image-two {
+                bottom: 20px;
+                left: 12%;
+            }
+
+            .about {
+                flex-direction: column;
+                gap: 30px;
+            }
+
+            .ingredients-layout {
+                flex-direction: column;
+            }
+
+            .bun-image {
+                max-width: 260px;
+                margin: auto;
+            }
+
+            .ingredient-list {
+                gap: 18px;
+            }
+
+            .favorites-grid {
+                flex-direction: column;
+            }
+
+            .footer-navigation ul {
+                flex-wrap: wrap;
+                gap: 18px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+    <div class="header-top">
+        <a href="index.html" class="logo">Seva's Bakery</a>
+
+        <nav class="navigation">
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="order.html">Order</a></li>
+        <li><a href="find-us.html">Find Us</a></li>
+    </ul>
+        </nav>
+        </div>
+
+        <!-- HERO BANNER -->
+        <section class="hero">
+
+            <h1>
+                Seva's<br>
+                Bakery
+            </h1>
+
+            <div class="hero-image image-one">
+        <img src="images/for-banner-1.jpg" alt="Bakery pastries">
+            </div>
+
+            <div class="hero-image image-two">
+        <img src="images/for-banner-2.jpg" alt="Homemade pastries">
+            </div>
+
+            <div class="hero-bottom">
+                <p>Homemade cakes & treats</p>
+                <a href="menu.html">Explore our pastries →</a>
+            </div>
+
+        </section>
+        </header>
+          
+        <main>
+       
+        <!-- ABOUT US -->
+        <section class="about section" id="about">
+
+            <div class="about-content">
+
+                <p class="eyebrow">OUR STORY</p>
+
+                <h2>About Us</h2>
+
+                <p class="about-text">
+                     Seva's Bakery is a home bakery where tradition meets love.
+                     We bake with care, using time-honored recipes and carefully selected ingredients.
+                </p>
+
+                <a href="#ingredients" class="text-link">
+                    Discover our story →
+                </a>
+
+            </div>
+
+            <div class="about-image">
+        <img src="images/shekerbura-set-table.jpg" alt="Shekerbura served on a table">
+            </div>
+
+        </section>
+
+
+        <!-- INGREDIENTS -->
+        <section class="ingredients" id="ingredients">
+
+            <p class="eyebrow">MADE WITH CARE</p>
+
+            <h2>Only the Best Ingredients</h2>
+
+            <div class="ingredients-layout">
+
+                <div class="ingredient-list">
+
+                    <div class="ingredient">
+                        <span>01</span>
+                        <p>Quality Flour</p>
+                    </div>
+
+                    <div class="ingredient">
+                        <span>02</span>
+                        <p>Fresh Ingredients</p>
+                    </div>
+
+                    <div class="ingredient">
+                        <span>03</span>
+                        <p>Traditional Recipes</p>
+                    </div>
+
+                </div>
+
+                <div class="bun-image">
+                    <img src="images/pakhlava.png" alt="Ganja pakhlava">
+                </div>
+
+                <div class="ingredient-list">
+
+                    <div class="ingredient">
+                        <span>04</span>
+                        <p>Natural Flavors</p>
+                    </div>
+
+                    <div class="ingredient">
+                        <span>05</span>
+                        <p>Careful Preparation</p>
+                    </div>
+
+                    <div class="ingredient">
+                        <span>06</span>
+                        <p>Homemade with Love</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- OUR FAVORITES -->
+        <section class="favorites section">
+
+            <p class="eyebrow">FROM OUR KITCHEN</p>
+
+            <h2>Our Favorites</h2>
+
+            <div class="favorites-grid">
+
+                <article class="favorite-item">
+                    <div class="favorite-image">
+                    <img src="images/pakhlava-product-pic.png" alt="Ganja pakhlava">
+                    </div>
+                    <h3>Ganja Pakhlava</h3>
+                </article>
+
+                <article class="favorite-item">
+                    <div class="favorite-image">
+                    <img src="images/shekerbura.png" alt="Shekerbura">
+                    </div>
+                    <h3>Shekerbura</h3>
+                </article>
+
+                <article class="favorite-item">
+                    <div class="favorite-image">
+                    <img src="images/shorgogali.png" alt="Shor gogal">
+                    </div>
+                    <h3>Shor Gogal</h3>
+                </article>
+
+            </div>
+
+            <a href="menu.html" class="text-link">
+                View the Menu →
+            </a>
+
+        </section>
+     </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-brand">
+            <h2>Seva's Bakery</h2>
+            <p>Homemade cakes & treats</p>
+        </div>
+
+        <nav class="footer-navigation">
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="order.html">Order</a></li>
+        <li><a href="find-us.html">Find Us</a></li>
+    </ul>
+        </nav>
+
+        <p class="copyright">
+            © 2026 Seva's Bakery
+        </p>
+
+    </footer>
+
+</body>
+</html>

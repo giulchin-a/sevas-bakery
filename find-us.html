@@ -1,0 +1,557 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Us | Seva's Bakery</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        /* GENERAL SETTINGS */
+
+        body {
+            line-height: 1.6;
+        }
+
+        /* HEADER */
+
+        .header {
+            background-color: #3B2115;
+            color: #FEF9E2;
+            padding: 24px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 30px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .find-us-link {
+            border-bottom: 1px solid #D9AD7C;
+            padding-bottom: 5px;
+        }
+
+
+        /* HERO */
+
+        .hero {
+            padding: 85px 20px;
+            text-align: center;
+        }
+
+        .hero p {
+            margin-bottom: 10px;
+            font-size: 13px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 58px;
+            font-weight: 600;
+        }
+
+        .hero .intro {
+            max-width: 550px;
+            margin: 15px auto 0;
+            font-size: 16px;
+        }
+
+
+        /* LOCATION */
+
+        .location-section {
+           display: flex;
+           align-items: center;
+           gap: 55px;
+           padding: 35px 10% 60px;
+        }
+
+        .location-text,
+        .location-image {
+            flex: 1;
+        }
+
+        .location-text h2 {
+            margin-top: 0;
+            font-size: 42px;
+        }
+
+        .location-image {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 300px;
+            padding: 30px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .location-image img {
+            width: 100%;
+            max-height: 350px;
+            object-fit: contain;
+            display: block;
+        }
+
+        .location-image p {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 28px;
+        }
+
+
+        /* FARMERS MARKET */
+
+        .market-section {
+            padding: 75px 10%;
+            background-color: #f2e8d2;
+            text-align: center;
+        }
+
+        .coming-soon {
+            display: inline-block;
+            margin-bottom: 12px;
+            padding: 6px 15px;
+            border: 1px solid #3B2115;
+            border-radius: 30px;
+            font-size: 12px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .market-section h2 {
+            margin: 0 0 15px;
+            font-size: 43px;
+        }
+
+        .market-intro {
+            max-width: 550px;
+            margin: 0 auto 35px;
+        }
+
+        .market-details {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+
+        .market-detail {
+            max-width: 260px;
+        }
+
+        .market-detail h3 {
+            margin-bottom: 8px;
+            font-size: 25px;
+        }
+
+        .market-detail p {
+            margin-top: 0;
+        }
+
+
+        /* INFORMATION CARDS */
+
+        .info-section {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            padding: 70px 8%;
+        }
+
+        .info-card {
+            flex: 1;
+            min-width: 220px;
+            max-width: 330px;
+            padding: 30px;
+            background-color: #fffdf5;
+            border: 1px solid #e8ddc3;
+            border-radius: 8px;
+            text-align: center;
+            transition: transform 0.3s ease,
+                        box-shadow 0.3s ease;
+        }
+
+        .info-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(59, 33, 21, 0.1);
+        }
+
+        .info-card h3 {
+            font-size: 27px;
+        }
+
+
+        /* SOCIAL MEDIA */
+
+        .social-section {
+            padding: 55px 20px;
+            background-color: #f2e8d2;
+            text-align: center;
+        }
+
+        .social-section h2 {
+            margin-top: 0;
+            font-size: 38px;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .social-link {
+            min-width: 150px;
+            padding: 14px 22px;
+            border: 1px solid #3B2115;
+            border-radius: 5px;
+            color: #3B2115;
+            text-decoration: none;
+            transition: background-color 0.3s ease,
+                        color 0.3s ease;
+        }
+
+        .social-link:hover,
+        .social-link:focus-visible {
+            background-color: #3B2115;
+            color: #FEF9E2;
+        }
+
+        .social-link span {
+            display: block;
+            margin-top: 3px;
+            font-size: 11px;
+            letter-spacing: 1px;
+        }
+
+
+        /* CONTACT */
+
+        .contact-section {
+            padding: 70px 20px;
+            text-align: center;
+        }
+
+        .contact-section h2 {
+            font-size: 40px;
+        }
+
+        .order-button {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 13px 30px;
+            background-color: #3B2115;
+            border: 1px solid #3B2115;
+            border-radius: 4px;
+            color: #FEF9E2;
+            text-decoration: none;
+            transition: background-color 0.3s ease,
+                        color 0.3s ease;
+        }
+
+        .order-button:hover,
+        .order-button:focus-visible {
+            background-color: transparent;
+            color: #3B2115;
+        }
+
+
+        /* MOBILE VERSION */
+
+        @media (max-width: 700px) {
+
+            .header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .navigation ul {
+                gap: 15px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .navigation a {
+                font-size: 11px;
+            }
+
+            h1 {
+                font-size: 44px;
+            }
+
+            .location-section {
+                flex-direction: column;
+                padding: 40px 8%;
+            }
+
+            .location-text h2,
+            .market-section h2 {
+                font-size: 35px;
+            }
+
+            .location-image {
+                width: 100%;
+                min-height: 220px;
+            }
+
+            .market-details {
+                gap: 25px;
+            }
+
+            .info-section {
+                padding: 45px 8%;
+            }
+
+            .footer-navigation ul {
+                flex-wrap: wrap;
+                gap: 18px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+        <div class="header">
+
+        <a href="index.html" class="logo">Seva's Bakery</a>
+
+        <nav class="navigation">
+    <ul>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="order.html">Order</a></li>
+        <li><a href="find-us.html" class="find-us-link" aria-current="page">Find Us</a></li>
+    </ul>
+        </nav>
+        </div>
+
+    <!-- HERO -->
+
+        <section class="hero">
+
+            <p>Visit Us</p>
+
+            <h1>Find Us</h1>
+
+            <p class="intro">
+                We look forward to sharing our homemade sweets
+                with you and becoming part of our local community.
+            </p>
+
+        </section>
+
+    </header>
+
+
+    <main>
+
+        <!-- LOCATION -->
+
+        <section class="location-section">
+
+            <div class="location-text">
+
+                <h2>Made with Love, Shared Locally</h2>
+
+                <p>
+                    Seva's Bakery is a small home bakery inspired
+                    by traditional Azerbaijani and family recipes.
+                    We prepare our sweets with care and offer them
+                    for pre-order and local events.
+                </p>
+
+                <p>
+                    Stay tuned for updates about where to find us
+                    and how to enjoy our homemade treats.
+                </p>
+
+            </div>
+
+            <div class="location-image">
+              <img src="images/baklava-plate.jpg" alt="Traditional Azerbaijani baklava served on a plate">
+            </div>
+
+        </section>
+
+
+        <!-- FARMERS MARKET -->
+
+        <section class="market-section">
+
+            <span class="coming-soon">Coming Soon</span>
+
+            <h2>Find Us at Newhall Farmers Market</h2>
+
+            <p class="market-intro">
+                We are getting ready to bring Seva's Bakery
+                to our local community! Visit the Newhall
+                Farmers Market and enjoy a lovely Saturday
+                morning in Old Town Newhall.
+            </p>
+
+            <div class="market-details">
+
+                <div class="market-detail">
+
+                    <h3>Market Schedule</h3>
+
+                    <p>
+                        Every Saturday<br>
+                        8:30 AM – 1:00 PM
+                    </p>
+
+                </div>
+
+                <div class="market-detail">
+
+                    <h3>Location</h3>
+
+                    <p>
+                        24500 Main Street<br>
+                        Newhall, CA 91321<br>
+                        Near Old Town Newhall Library
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INFORMATION CARDS -->
+
+        <section class="info-section">
+
+            <div class="info-card">
+
+                <h3>Homemade</h3>
+
+                <p>
+                    Every treat is prepared with care,
+                    inspired by traditional family recipes.
+                </p>
+
+            </div>
+
+            <div class="info-card">
+
+                <h3>Made to Order</h3>
+
+                <p>
+                    Our sweets are prepared fresh for
+                    your special occasions and gatherings.
+                </p>
+
+            </div>
+
+            <div class="info-card">
+
+                <h3>Local Community</h3>
+
+                <p>
+                    We are excited to connect with our
+                    community through local events and markets.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- SOCIAL MEDIA -->
+
+        <section class="social-section">
+
+            <h2>Follow Along</h2>
+
+            <p>
+                Stay connected and be the first to hear
+                about our latest updates.
+            </p>
+
+            <div class="social-links">
+
+                <a href="#" class="social-link">
+                    Instagram
+                    <span>Coming Soon</span>
+                </a>
+
+                <a href="#" class="social-link">
+                    Facebook
+                    <span>Coming Soon</span>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT -->
+
+        <section class="contact-section">
+
+            <h2>Have Something Special in Mind?</h2>
+
+            <p>
+                Explore our menu and discover our homemade sweets.
+            </p>
+
+            <a href="menu.html" class="order-button">
+                Explore Our Menu
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer-brand">
+
+            <h2>Seva's Bakery</h2>
+
+            <p>Homemade cakes & treats</p>
+
+        </div>
+
+        <nav class="footer-navigation">
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="order.html">Order</a></li>
+        <li><a href="find-us.html">Find Us</a></li>
+    </ul>
+       </nav>
+
+        <p class="copyright">
+            © 2026 Seva's Bakery
+        </p>
+
+    </footer>
+
+</body>
+</html>
